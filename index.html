@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arihant Singh | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #111827, #020617);
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+    a { color: #22d3ee; text-decoration: none; }
+
+    header {
+      padding: 90px 20px 70px;
+      text-align: center;
+      position: relative;
+    }
+    header::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 120px;
+      height: 3px;
+      background: linear-gradient(90deg, #22d3ee, #6366f1);
+      border-radius: 5px;
+    }
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      color: #9ca3af;
+      margin-top: 12px;
+      font-size: 1.05rem;
+    }
+
+    .links a {
+      margin: 0 8px;
+      display: inline-block;
+      margin-top: 26px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(6px);
+      transition: all 0.3s ease;
+    }
+    .links a:hover {
+      background: linear-gradient(135deg, #22d3ee, #6366f1);
+      color: #020617;
+      transform: translateY(-3px);
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 70px 24px;
+    }
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 26px;
+      position: relative;
+    }
+    h2::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(90deg, #22d3ee, #6366f1);
+      border-radius: 4px;
+    }
+
+    .skills span {
+      display: inline-block;
+      margin: 8px;
+      padding: 10px 18px;
+      border-radius: 14px;
+      font-size: 0.9rem;
+      background: linear-gradient(135deg, rgba(34,211,238,0.15), rgba(99,102,241,0.15));
+      border: 1px solid rgba(255,255,255,0.08);
+      transition: 0.3s;
+    }
+    .skills span:hover {
+      transform: translateY(-4px) scale(1.03);
+      background: linear-gradient(135deg, #22d3ee, #6366f1);
+      color: #020617;
+    }
+
+    .project {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 26px;
+      border-radius: 18px;
+      margin-bottom: 26px;
+      transition: 0.3s;
+    }
+    .project:hover {
+      transform: translateY(-6px);
+      border-color: #22d3ee;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: #9ca3af;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Arihant Singh</h1>
+    <p>Student | Aspiring Computer Science Engineer</p>
+    <div class="links">
+      <a href="https://github.com/Arihantss" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/arihant-singh-0783b5291/" target="_blank">LinkedIn</a>
+      <a href="https://leetcode.com/u/Arihant006/" target="_blank">LeetCode</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      I am a computer science student with a growing interest in programming, problem-solving, and technology.
+      I enjoy learning by building, experimenting with code, and improving my logical thinking through platforms
+      like LeetCode. My goal is to develop strong fundamentals in computer science and grow into a skilled software engineer.
+    </p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>C</span>
+      <span>C++</span>
+      <span>Basics of Python</span>
+      <span>Data Structures (Learning)</span>
+      <span>Problem Solving</span>
+      <span>Blender (3D Basics)</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Practice Programs & DSA</h3>
+      <p>
+        Collection of beginner-level programs and data structure practice problems
+        implemented while learning C/C++ and problem-solving.
+      </p>
+      <a href="https://github.com/Arihantss" target="_blank">View on GitHub →</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>
+      Want to connect or collaborate?
+      Reach out via <a href="https://www.linkedin.com/in/arihant-singh-0783b5291/" target="_blank">LinkedIn</a>
+      or check out my work on <a href="https://github.com/Arihantss" target="_blank">GitHub</a>.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Arihant Singh | Built with ❤️ and late-night debugging</p>
+  </footer>
+
+</body>
+</html>
